@@ -1,0 +1,33 @@
+{
+    "name": "properti/pinpoint",
+    "description": "A Statamic fieldtype and tag for an image with numbered pins, each with a heading and a short text.",
+    "type": "statamic-addon",
+    "license": "proprietary",
+    "autoload": {
+        "psr-4": {
+            "Properti\\Pinpoint\\": "src"
+        }
+    },
+    "require": {
+        "php": "^8.3",
+        "statamic/cms": "^6.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "pixelfear/composer-dist-plugin": true
+        }
+    },
+    "extra": {
+        "statamic": {
+            "name": "Pinpoint",
+            "description": "Image with numbered pins."
+        },
+        "laravel": {
+            "providers": [
+                "Properti\\Pinpoint\\ServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
